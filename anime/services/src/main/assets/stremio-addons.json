@@ -1,19 +1,5 @@
 [
  {
-  "name": "101Catalogs",
-  "description": "600+ movie & TV lists, with metadata. 148 Anime Kitsu lists, 70 streaming lists like AppleTV +, Disney, HBO Max... All the Catalogs you need in a single place + exclusive lists.",
-  "url": "https://api.101catalogs.xyz/manifest.json",
-  "resources": [
-   "catalog",
-   "meta"
-  ],
-  "types": [
-   "movie",
-   "series",
-   "101Genres"
-  ]
- },
- {
   "name": "3D Movies",
   "description": "Stream the ultimate 3D experience. Watch premium 1080p SBS (side-by-side) and OU (over-under) movies, updated daily on your Meta Quest, Google Cardboard, VR BOX or 3D TV from LG and Samsung. For support or custom addon development, contact: 3dmovies@atomicmail.io.",
   "url": "https://fun.3dmovies.workers.dev/manifest.json",
@@ -168,6 +154,18 @@
   ]
  },
  {
+  "name": "AddTORR",
+  "description": "Smart filtering and stream customization for Stremio Filtragem inteligente e personalização de streams para Stremio.",
+  "url": "https://addtorr.vercel.app/manifest.json",
+  "resources": [
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
   "name": "Adult Stremio Addon",
   "description": "Adult content with a ton of customization, and enhanced metadata (posters, scene info, performers, etc). Supports Real-Debrid and TorBox streaming. Click CONFIGURE before installing to add tokens and customize your catalogs.",
   "url": "https://asa.00696900.xyz/manifest.json",
@@ -195,18 +193,6 @@
    "AdultVideo"
   ],
   "adult": true
- },
- {
-  "name": "Age Ratings",
-  "description": "Addon for displaying the age rating of the movie / series being viewed.",
-  "url": "https://72059fbbd1e5-stremio-addon-age-ratings.baby-beamup.club/manifest.json",
-  "resources": [
-   "stream"
-  ],
-  "types": [
-   "movie",
-   "series"
-  ]
  },
  {
   "name": "AI Search",
@@ -294,6 +280,20 @@
   ]
  },
  {
+  "name": "AKO Arabic Sources",
+  "description": "Arabic movies, series, Ramadan dramas, Turkish dramas & cartoons from 11 sources (ShoofLive, Esheeeq, ShoofVod, VidiPlay, Krmzy, StarDima, TXCima, ArabFleex, TopCinema, DimaToon, ArabSeed) with verified progressive MP4 & HLS playback for Stremio and Nuvio.",
+  "url": "https://akotv.sweenyxq.me/c_eyJjIjpbImFyYWJpYy1tb3ZpZXMiLCJhcmFiaWMtc2VyaWVzIiwicmFtYWRhbiIsInR1cmtpc2giLCJmb3JlaWduIiwiY2xhc3NpYy1jYXJ0b29ucyJdLCJxIjpbIjIxNjBwIiwiMTA4MHAiLCI3MjBwIiwiNDgwcCJdLCJzIjpbInNob29mbGl2ZSIsImVzaGVlZXEiLCJzaG9vZnZvZCIsInZpZGlwbGF5Iiwia3JtenkiLCJzdGFyZGltYSIsInR4Y2ltYSIsImFyYWJmbGVleCIsInRvcGNpbmVtYSIsImRpbWF0b29uIiwiYXJhYnNlZWQiXSwibyI6ImRlc2MiLCJtcSI6MCwibXAiOjB9/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
   "name": "Akwam",
   "description": "Elevate your Stremio experience with seamless access to Akwam links, effortlessly",
   "url": "https://akwam.driviumapp.com/manifest.json",
@@ -356,6 +356,17 @@
   "types": [
    "series",
    "movie"
+  ]
+ },
+ {
+  "name": "Anilist Search",
+  "description": "Search and browse anime catalogs filtered by all AniList tags (unofficial).",
+  "url": "https://anilist-search.onrender.com/manifest.json",
+  "resources": [
+   "catalog"
+  ],
+  "types": [
+   "anilist"
   ]
  },
  {
@@ -523,6 +534,20 @@
   "types": [
    "movie",
    "series"
+  ]
+ },
+ {
+  "name": "AnimesFHD",
+  "description": "Animes legendados e dublados em PT-BR com lançamentos rápidos: episódios novos entram sozinhos, o dia todo, assim que saem. Populares, dublados e filmes, sem torrent.",
+  "url": "https://animesfhd.net/stremio/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "series",
+   "movie"
   ]
  },
  {
@@ -713,6 +738,18 @@
   ]
  },
  {
+  "name": "Archive-DZ",
+  "description": "🎬 Films et séries en streaming depuis Internet Archive — Public domain & contenus libres, avec tri par langue, qualité et taille.",
+  "url": "https://adlencin-vv.onrender.com/manifest.json",
+  "resources": [
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
   "name": "Asian Club",
   "description": "Tu contenido asiático en un solo lugar.",
   "url": "https://ac.aransystems.duckdns.org/manifest.json",
@@ -790,6 +827,21 @@
   "types": [
    "series",
    "movie"
+  ]
+ },
+ {
+  "name": "Auto-Scraper",
+  "description": "Obtiene enlaces directos HLS/DASH desde: Cinevu, Cineruv, Atlantic, CinemaArmy, Movy, MovieNerds, Dulo, Embed.filmu.in, VidSrc.su, Cuevana, VideoApp, Cuevana3EU, Gnula, Gnula.beer, Cinefilia, ok.ru grupos, RetroTVE, Yandex Disk, MoviePlus, DeepFlix, FrikiSeries, LACartoons, Rave Peliculas, Cineova, GenteClic, Clasicofilm, GanoVideo, JKAnime, LatAnime, Anime-JL, PelisGO, Cuevana9, DramaFun, FlixLatam, CuevanaPRO, PelisPlus21, MovieDays, Vitamina, PelisPlusSX, Cuevana3LA, Torofilm, PelisPlus.yt, Mhdflix, VerPeliculasOnline, PlayLatinSRC, FilmEkseni, FlixHQz, Retina Latina, Fawesome, Wikimedia Commons, Plex, Filmzie, STIRR, Classix, StagaTV, ok.ru (Yandex), Internet Archive, Vexo, VidFast, 123MoviesFree, Black Box, Vidrift, Aether, Rivestream, LatestMovies, VidAPI, rarefilmm, Braflix, Xuper",
+  "url": "https://vm-oracle.duckdns.org/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series",
+   "tv"
   ]
  },
  {
@@ -900,18 +952,40 @@
   ]
  },
  {
-  "name": "BestCine",
-  "description": "Filmes, séries e canais de TV ao vivo em HD/4K PT-BR. Múltiplos servidores dedicados.",
-  "url": "https://bestcine.dpdns.org/manifest.json",
+  "name": "Best of IMDb",
+  "description": "The best-rated movies and series on IMDb. Filter by genre and decade.",
+  "url": "https://bestofimdb.netlify.app/manifest.json",
+  "resources": [
+   "catalog"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
+  "name": "Best Torrents",
+  "description": "Stream the ultimate movie experience. Watch premium 1080p HD movies, updated daily. For support or custom addon development, contact: besttorents@atomicmail.io.",
+  "url": "https://fun.rfnx.workers.dev/manifest.json",
   "resources": [
    "catalog",
    "meta",
    "stream"
   ],
   "types": [
+   "movie"
+  ]
+ },
+ {
+  "name": "BestCine",
+  "description": "Para utilizar o BestCine, conecte sua conta Google em: https://bestcine.dpdns.org",
+  "url": "https://bestcine.dpdns.org/manifest.json",
+  "resources": [
+   "stream"
+  ],
+  "types": [
    "movie",
-   "series",
-   "tv"
+   "series"
   ]
  },
  {
@@ -1088,6 +1162,18 @@
   ]
  },
  {
+  "name": "Butaca",
+  "description": "Spanish movies & series addon — Polish in Beta. Finds a working link for the film or show you ask for; holds no files, the file goes straight to you.",
+  "url": "https://butaca.plavio.site/manifest.json",
+  "resources": [
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
   "name": "Cagelog",
   "description": "Your favorite actors, directors and sagas on Stremio",
   "url": "https://cagelog.affogo.fyi/manifest.json",
@@ -1200,6 +1286,18 @@
   ]
  },
  {
+  "name": "Channel Rewind – Disney Movies & Shows",
+  "description": "Walt Disney Pictures films, Disney Channel originals, and Disney and Pixar animation.",
+  "url": "https://channel-rewind-collection.pages.dev/manifest.json",
+  "resources": [
+   "catalog"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
   "name": "Christmas Movies",
   "description": "Cinemeta movie / series catalogs",
   "url": "https://cinemeta-catalogs.strem.io/christmaspopular/manifest.json",
@@ -1234,18 +1332,15 @@
   ]
  },
  {
-  "name": "CineHack Torbox",
-  "description": "Catálogo Latino / Subtitulado con streams via Torbox.",
-  "url": "https://addontb.cinehack.net/manifest.json",
+  "name": "CIN",
+  "description": "CIN enhances your Stremio experience with fast loading, high-quality playback options, and a clean modern interface — built for speed, simplicity, and convenience. 🚀 Fast source loading ✨ High-quality options 🌍 Multi-language support 🎧 Advanced audio & video support ⚡ Lightweight and optimized",
+  "url": "https://cin.arthurrhyswilde.workers.dev/manifest.json",
   "resources": [
-   "catalog",
-   "meta",
    "stream"
   ],
   "types": [
    "movie",
-   "series",
-   "anime"
+   "series"
   ]
  },
  {
@@ -1304,6 +1399,19 @@
   ]
  },
  {
+  "name": "CineSenseAI",
+  "description": "Under every film and series: the age with its reason, the mood and what may bother you. Search by words or voice: \"dark thriller without gore\", \"like Breaking Bad but funnier\".",
+  "url": "https://api.cinesenseai.com/stremio/manifest.json",
+  "resources": [
+   "catalog",
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
   "name": "CineTorrent",
   "description": "Find Multi Language Torrent Streams for Movies and TV Shows supports (Brazilian Portuguese and English) - (TV Shows Support Comming Soon)",
   "url": "https://150203dd784e-cinetorrent-addon.baby-beamup.club/manifest.json",
@@ -1331,6 +1439,23 @@
   "name": "CNCVerse Bridge",
   "description": "Cloudstream plugin bridge for Stremio — Developed by NivinCNC",
   "url": "https://cncverse.dpdns.org/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream",
+   "subtitles"
+  ],
+  "types": [
+   "movie",
+   "series",
+   "other",
+   "tv"
+  ]
+ },
+ {
+  "name": "CNCVerse Bridge · Main",
+  "description": "Cloudstream plugin bridge for Stremio — Developed by NivinCNC",
+  "url": "https://cncverse.dpdns.org/u/p_0w1h8kl2m1r1eu/manifest.json",
   "resources": [
    "catalog",
    "meta",
@@ -1413,7 +1538,7 @@
  },
  {
   "name": "CotonetKids",
-  "description": "🇵🇹 Em português de Portugal. 12 fontes: Cotonet, TugaKids, PTGDrive, Tugaflix, Os Teus Filmes Tuga, TVParaPobres KiDS, … 2000 filmes e 500 séries.",
+  "description": "🇵🇹 Em português de Portugal. 17 fontes: Cotonet, TugaKids, PTGDrive, Tugaflix, Os Teus Filmes Tuga, TVParaPobres KiDS, … 900 filmes e 200 séries.",
   "url": "https://tvs-de-portugal.fly.dev/kids/manifest.json",
   "resources": [
    "catalog",
@@ -1424,6 +1549,17 @@
   "types": [
    "movie",
    "series"
+  ]
+ },
+ {
+  "name": "Criterion Collection",
+  "description": "Unofficial. Popular films from the Criterion Collection, ranked by popularity, as a row on your Stremio home screen. Not affiliated with The Criterion Collection.",
+  "url": "https://kendall-lang.github.io/criterion-stremio/manifest.json",
+  "resources": [
+   "catalog"
+  ],
+  "types": [
+   "movie"
   ]
  },
  {
@@ -1472,6 +1608,19 @@
   ]
  },
  {
+  "name": "CVNFLIX Translator",
+  "description": "AI subtitle translator for Stremio. Lists subtitles from several sources, checks their timing against your video, and translates the one you pick into 27 languages. Each cue keeps its original timing. Sign in on the addon website to get your personal install link.",
+  "url": "https://subt.onrcvndev.com.tr/manifest.json",
+  "resources": [
+   "subtitles"
+  ],
+  "types": [
+   "movie",
+   "series",
+   "anime"
+  ]
+ },
+ {
   "name": "CvnStream",
   "description": "IMDb ID üzerinden seçili kaynaklarda stream linki bulur.",
   "url": "https://cvnstream.onrcvndev.com.tr/manifest.json",
@@ -1494,6 +1643,32 @@
   "types": [
    "movie",
    "series"
+  ]
+ },
+ {
+  "name": "Daebak Korean Drama",
+  "description": "Korean Drama & Series for your long day.",
+  "url": "https://daebak.muvibox.my.id/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream",
+   "subtitles"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
+  "name": "Daily Doze",
+  "description": "Browse IMDb lists and streaming catalogs for India and the USA.",
+  "url": "https://imdb-catalog-addon.vercel.app/manifest.json",
+  "resources": [
+   "catalog"
+  ],
+  "types": [
+   "movie"
   ]
  },
  {
@@ -1522,6 +1697,18 @@
   ],
   "types": [
    "DC Universe",
+   "movie",
+   "series"
+  ]
+ },
+ {
+  "name": "DC Universe",
+  "description": "Explore the DC Universe by release date, movies, series, and animations!",
+  "url": "https://yay-superherologs1.vercel.app/manifest.json",
+  "resources": [
+   "catalog"
+  ],
+  "types": [
    "movie",
    "series"
   ]
@@ -1623,17 +1810,26 @@
   ]
  },
  {
-  "name": "Discord Rich Presence Addon",
-  "description": "Addon that updates Discord status with the current stream from Stremio.",
-  "url": "https://4daa2bdba2f6-stremio-rich-presence.baby-beamup.club/manifest.json",
+  "name": "Digital Release Radar",
+  "description": "Recently-released and upcoming digital movie releases, region by region. Pick your regions, then sort and filter the rows however you like — no account needed. Powered by https://release-notifier.yoshevbot.uk",
+  "url": "https://release-notifier.yoshevbot.uk/manifest.json",
   "resources": [
-   "meta",
-   "subtitles"
+   "catalog"
+  ],
+  "types": [
+   "movie"
+  ]
+ },
+ {
+  "name": "Director & Creator",
+  "description": "Mostra tra le fonti il regista del film o il creatore della serie, con link alla pagina TMDB. Shows the movie director or the series creator in the stream list. Richiede una chiave API TMDB gratuita / Requires a free TMDB API key. This product uses the TMDB API but is not endorsed or certified by TMDB.",
+  "url": "https://stremio-director-addon.vercel.app/manifest.json",
+  "resources": [
+   "stream"
   ],
   "types": [
    "movie",
-   "series",
-   "channel"
+   "series"
   ]
  },
  {
@@ -1659,6 +1855,18 @@
   ],
   "types": [
    "movie"
+  ]
+ },
+ {
+  "name": "Disney · Animación y Pixar",
+  "description": "Catálogos de películas y series por estreno y franquicia. Solo organiza fichas; no incluye reproducción ni enlaces.",
+  "url": "https://yancha10.github.io/stremio-dragonball-es-catalog/disney/manifest.json",
+  "resources": [
+   "catalog"
+  ],
+  "types": [
+   "movie",
+   "series"
   ]
  },
  {
@@ -1742,22 +1950,9 @@
   ]
  },
  {
-  "name": "DragonBall Addon",
-  "description": "Todas las series DragonBall",
-  "url": "https://dragonball.2red.com.es/manifest.json",
-  "resources": [
-   "catalog",
-   "meta",
-   "stream"
-  ],
-  "types": [
-   "series"
-  ]
- },
- {
-  "name": "Dual Subtitles",
-  "description": "Watch movies and series with dual subtitles - see two languages simultaneously for better language learning!",
-  "url": "https://stremio-dual-subtitles.vercel.app/manifest.json",
+  "name": "Dual Subs",
+  "description": "Set up required: open dualsubs.vagames.net/go on any device (1 minute, free trial). New: AI+ auto-translates any missing subtitle language. Two subtitle languages at once, the one you are learning above your own. Both lines are aligned so they stay in sync. Any pair from 37 languages, on desktop, Android, TV and web. (AI+ is an optional subscription.) By VAGames.",
+  "url": "https://dualsubs.vagames.net/manifest.json",
   "resources": [
    "subtitles"
   ],
@@ -1787,18 +1982,6 @@
   "resources": [
    "catalog",
    "meta",
-   "stream"
-  ],
-  "types": [
-   "movie",
-   "series"
-  ]
- },
- {
-  "name": "Easynews",
-  "description": "The original (still mainteined, developed and going strong) Easynews addon",
-  "url": "https://ea627ddf0ee7-easynews.baby-beamup.club/manifest.json",
-  "resources": [
    "stream"
   ],
   "types": [
@@ -1950,6 +2133,34 @@
   ]
  },
  {
+  "name": "F1 Live",
+  "description": "Ready to enter the cockpit?",
+  "url": "https://f290f50675d2-f1live.baby-beamup.club/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "tv"
+  ]
+ },
+ {
+  "name": "Fastwater",
+  "description": "Your Fastwater library in Stremio: the movies and shows in your private cloud. Needs a Fastwater plan.",
+  "url": "https://fastwater.app/stremio/public/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
   "name": "FayaTV",
   "description": "IPTV channels from every country and live-sports",
   "url": "https://fayatv.stravo.site/d/manifest.json",
@@ -1999,6 +2210,22 @@
   ],
   "types": [
    "movie"
+  ]
+ },
+ {
+  "name": "Filmora",
+  "description": "Catalogs and streams gathered in one add-on, with sources sorted by peers.",
+  "url": "https://filmora.rafaelhuieghfalcon.workers.dev/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series",
+   "anime",
+   "other"
   ]
  },
  {
@@ -2098,6 +2325,34 @@
   ]
  },
  {
+  "name": "FmS",
+  "description": "Discover movies, films and TV series with Find More Stories (FmS). Explore handpicked recommendations, curated playlists and themed collections. Less scrolling. More stories. Catalog discovery only; no video streams.",
+  "url": "https://findmorestories.hubeoo.com/manifest.json",
+  "resources": [
+   "catalog"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
+  "name": "Food Stories",
+  "description": "Do you watch TV while you eat? Food Stories is the perfect dinner companion. It's a hand-picked collection of food films, dramas, anime and documentaries, from late-night comfort like Midnight Diner and Ramen Daisuki Koizumi-san to solo feasts in The Solitary Gourmet and the kitchen chaos of The Bear. Grab your bowl, press play, and let every meal come with a story. 🍜",
+  "url": "https://h-gate.site/food-stories/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream",
+   "subtitles"
+  ],
+  "types": [
+   "Food Stories",
+   "movie",
+   "series"
+  ]
+ },
+ {
   "name": "Forced Sub (IT)",
   "description": "Legenda forced em italiano - so os trechos em outro idioma dentro do audio italiano (ex: dothraki em Game of Thrones). Feito para funcionar na Samsung TV Tizen.",
   "url": "https://stremio-forced-sub.info-rercoin.workers.dev/manifest.json",
@@ -2137,15 +2392,17 @@
  },
  {
   "name": "FrostStream",
-  "description": "Filmes e séries com reprodução rapida, multiplas fontes para assistir, e sobretudo sem travamentos e com ótima qualidade. Aproveite sem interrupções.",
+  "description": "Filmes, séries e canais ao vivo com reprodução rapida, multiplas fontes para assistir, e sobretudo sem travamentos e com ótima qualidade. Aproveite sem interrupções.",
   "url": "https://froststream.cloutteam.com/manifest.json",
   "resources": [
+   "catalog",
    "meta",
    "stream"
   ],
   "types": [
    "movie",
-   "series"
+   "series",
+   "tv"
   ]
  },
  {
@@ -2242,7 +2499,7 @@
  },
  {
   "name": "GlobalSubs",
-  "description": "AI subtitle translation into 25 languages, powered by OpenAI. Sign in at globalsubs-ai.com to activate.",
+  "description": "SETUP REQUIRED: this link alone shows no subtitles. Sign in free at globalsubs-ai.com/install and install your personal link instead. AI subtitle translation into 25 languages, powered by OpenAI.",
   "url": "https://addon.globalsubs-ai.com/manifest.json",
   "resources": [
    "subtitles"
@@ -2292,6 +2549,19 @@
    "series",
    "anime",
    "subtitles"
+  ]
+ },
+ {
+  "name": "GuiRepo TV & Esportes BR",
+  "description": "Canais ao Vivo e Agenda Esportiva unificados (BRFlix TV, EmbedTV, TV a Cabo, RedeCanais TV e Rei dos Embeds).",
+  "url": "https://guirepo-tv-addon.guirepo.workers.dev/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "channel"
   ]
  },
  {
@@ -2362,6 +2632,19 @@
    "movie",
    "series",
    "HdHub"
+  ]
+ },
+ {
+  "name": "Heartio",
+  "description": "Stream your favorite iHeartRadio stations directly in Stremio.",
+  "url": "https://heartio-ydud.onrender.com/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "radio"
   ]
  },
  {
@@ -2467,7 +2750,8 @@
   "types": [
    "movie",
    "series"
-  ]
+  ],
+  "adult": true
  },
  {
   "name": "HispaSubs",
@@ -2591,19 +2875,6 @@
   ]
  },
  {
-  "name": "Indian FM Radio HD",
-  "description": "Indian FM Radio Stations HD Streams. Stream FM in various languages - Hindi, Tamil, Telugu, Malayalam, Bengali, Odia. All are free streams available on the internet. No copyright infringement intended.",
-  "url": "https://india-fm-radio-hd.vercel.app/manifest.json",
-  "resources": [
-   "catalog",
-   "meta",
-   "stream"
-  ],
-  "types": [
-   "live"
-  ]
- },
- {
   "name": "Indian Regional Catalog",
   "description": "🇮🇳 Indian Regional Movies & Series Catalog Add-on. Available Catalogs: Telugu, Hindi, Tamil, Bengali, Malayalam, Kannada, Marathi, Gujarati, Punjabi, Hindi Dubbed, OTT Releases",
   "url": "https://83e20802dcf1-indian-streams.baby-beamup.club/manifest.json",
@@ -2706,6 +2977,21 @@
    "stream"
   ],
   "types": [
+   "tv"
+  ]
+ },
+ {
+  "name": "Iracemaflix",
+  "description": "Filmes, séries, canais de TV, eventos ao vivo, doramas, novelas, animes e muito mais. Conteúdos dublados em PT-BR e legendados.",
+  "url": "https://iracemaflix-addon.eu.cc/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series",
    "tv"
   ]
  },
@@ -2956,6 +3242,20 @@
   ]
  },
  {
+  "name": "KOD",
+  "description": "Find playback options for movies, series, and anime. Configure resolution, source selection, sorting, and optional debrid services at https://kodzao.null-hexqx.workers.dev/configure.",
+  "url": "https://kodzao.null-hexqx.workers.dev/manifest.json",
+  "resources": [
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series",
+   "anime",
+   "other"
+  ]
+ },
+ {
   "name": "KONTYX Subtitles",
   "description": "KONTYX Subtitles – Hybrid Subtitle Intelligence System Press Play and simply enjoy. Available subtitles appear almost instantly, while new AI translations are ready within seconds. No refresh needed. Translations are natural, context-aware, and designed to approach human quality. 🇬🇷 🇬🇧 🇪🇸 80 languages",
   "url": "https://subs.kontyx.gr/stremio/v2/manifest.json",
@@ -2973,6 +3273,45 @@
   "url": "https://4b139a4b7f94-ktuvit-stremio.baby-beamup.club/manifest.json",
   "resources": [
    "subtitles"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
+  "name": "Lalea - learn with dual subtitles",
+  "description": "Original line and its translation in one subtitle track, in 114 languages. Words from what you watched wait for you in Lalea: cards and short reviews.",
+  "url": "https://lalea.app/stremio/manifest.json",
+  "resources": [
+   "subtitles"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
+  "name": "Language Ratings",
+  "description": "How much swearing is in a film or episode, counted from its English subtitles, before you press play. Independent; not affiliated with Stremio or OpenSubtitles.",
+  "url": "https://addon.familyfiltertv.com/manifest.json",
+  "resources": [
+   "catalog",
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
+  "name": "LAT-ADD",
+  "description": "Addon exclusivo de contenido latino. Disfruta de películas, series y anime con reproducción directa y en máxima calidad. Requiere cuenta: crea la tuya o inicia sesión para obtener tu link de instalación.",
+  "url": "https://lat-add.lzid.me/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
   ],
   "types": [
    "movie",
@@ -3047,6 +3386,20 @@
  },
  {
   "name": "LegendasBR (PT-BR & Multi-Fonte)",
+  "description": "Legendas em Português do Brasil (PT-BR) e Português (PT)",
+  "url": "https://legendasbr.site/stremio/manifest.json",
+  "resources": [
+   "subtitles"
+  ],
+  "types": [
+   "movie",
+   "series",
+   "anime",
+   "tv"
+  ]
+ },
+ {
+  "name": "LegendasBR (PT-BR & Multi-Fonte)",
   "description": "Legendas em Português do Brasil (PT-BR) e Português (PT) com atualização dinâmica.",
   "url": "https://legendas.legendasbr.site/stremio/manifest.json",
   "resources": [
@@ -3085,6 +3438,19 @@
    "movie",
    "series",
    "anime"
+  ]
+ },
+ {
+  "name": "Letterboxd",
+  "description": "Your Letterboxd watchlists, lists and diaries as Stremio catalogs, with genre filter, Letterboxd ratings and an option to hide films you've already watched. No login needed. Free & open source; not affiliated with Letterboxd.",
+  "url": "https://letterboxd-stremio.netlify.app/manifest.json",
+  "resources": [
+   "catalog",
+   "meta"
+  ],
+  "types": [
+   "movie",
+   "series"
   ]
  },
  {
@@ -3136,6 +3502,18 @@
    "movie",
    "series",
    "tv"
+  ]
+ },
+ {
+  "name": "Looney Tunes · Clásicos y más",
+  "description": "Cortos de Looney Tunes y Merrie Melodies por década, películas y series. Solo fichas; no incluye reproducción ni enlaces.",
+  "url": "https://yancha10.github.io/stremio-dragonball-es-catalog/looney/manifest.json",
+  "resources": [
+   "catalog"
+  ],
+  "types": [
+   "movie",
+   "series"
   ]
  },
  {
@@ -3283,19 +3661,6 @@
   ]
  },
  {
-  "name": "Maine News",
-  "description": "Stremio Add-On to Watch Maine Local News Stations",
-  "url": "https://a0da031547f5-stremio-mainelocalnews.baby-beamup.club/manifest.json",
-  "resources": [
-   "catalog",
-   "meta",
-   "stream"
-  ],
-  "types": [
-   "Local News"
-  ]
- },
- {
   "name": "MAL-Stremio Addon",
   "description": "Provides users with watchlist content from MyAnimeList within Stremio. This addon only provides catalogs, with the help of AnimeKitsu",
   "url": "https://mal-stremio.vercel.app/manifest.json",
@@ -3328,6 +3693,30 @@
   "name": "Marvel",
   "description": "Watch the entire Marvel catalog! MCU and X-Men (chronologically organized), Movies, Series, and Animations!",
   "url": "https://addon-marvel.gonp.deno.net/manifest.json",
+  "resources": [
+   "catalog"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
+  "name": "Marvel",
+  "description": "Watch the entire Marvel catalog! MCU and X-Men (chronologically organized), Movies, Series, and Animations!",
+  "url": "https://yay-superherologs2.vercel.app/manifest.json",
+  "resources": [
+   "catalog"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
+  "name": "Marvel",
+  "description": "Watch the entire Marvel catalog! MCU and X-Men (chronologically organized), Movies, Series, and Animations!",
+  "url": "https://addon-marvel.onrender.com/manifest.json",
   "resources": [
    "catalog"
   ],
@@ -3378,6 +3767,19 @@
   ]
  },
  {
+  "name": "Marvel Universe",
+  "description": "Marvel-films en -series met MCU-kijkvolgorde en themacollecties. Catalogus-add-on; streams komen van je andere Stremio-add-ons.",
+  "url": "https://marvel-universe-stremio.onrender.com/manifest.json",
+  "resources": [
+   "catalog",
+   "meta"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
   "name": "MatchLetter · Watch Together",
   "description": "Your MatchLetter watchlist, friends’ Letterboxd watchlists, shared movie-night picks, public Letterboxd/IMDb lists and recommendations. See your friends’ ratings right on the movie page.",
   "url": "https://www.matchletter.com/stremio/manifest.json",
@@ -3402,6 +3804,31 @@
   "types": [
    "sports",
    "tv"
+  ]
+ },
+ {
+  "name": "MCU Order",
+  "description": "The whole Marvel Cinematic Universe, every movie and Disney+ series, in release order and chronological order, with posters. Unofficial fan addon.",
+  "url": "https://quiet-haze-23f7.moahmedsobhy99.workers.dev/manifest.json",
+  "resources": [
+   "catalog"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
+  "name": "MCU Timeline – Official Chronology",
+  "description": "Marvel/Disney+ MCU Complete Timeline in official chronological order. Auto-refreshes from Marvel and provides metadata only — no streams.",
+  "url": "https://0f9587522331-mcu-timeline-stremio-addon.baby-beamup.club/manifest.json",
+  "resources": [
+   "catalog",
+   "meta"
+  ],
+  "types": [
+   "movie",
+   "series"
   ]
  },
  {
@@ -3444,6 +3871,32 @@
   "types": [
    "movie",
    "series"
+  ]
+ },
+ {
+  "name": "MediathekView DE (Erweitert)",
+  "description": "Alle deutschen ÖR-Sender mit erhöhter Anzahl an Inhalten",
+  "url": "https://mediathekviewpro-myromiles.onrender.com/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "movie"
+  ]
+ },
+ {
+  "name": "MediathekView DE (Erweitert)",
+  "description": "Alle deutschen ÖR-Sender mit erhöhter Anzahl an Inhalten",
+  "url": "https://mhub-addon.onrender.com/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "movie"
   ]
  },
  {
@@ -3514,6 +3967,48 @@
    "MindGeek Compact"
   ],
   "adult": true
+ },
+ {
+  "name": "Mistletoe Marathon",
+  "description": "338 made-for-TV Christmas romance movies (2010–2026), browsable by year or by rating. Catalog only, no streams. Small-town bakeries, big-city executives, and at least one prince, guaranteed.",
+  "url": "https://griffinledingham.github.io/mistletoe-marathon-stremio-addon/manifest.json",
+  "resources": [
+   "catalog"
+  ],
+  "types": [
+   "movie"
+  ]
+ },
+ {
+  "name": "Mix de Catálogos",
+  "description": "Especial da Época, Popular, Em Tendência, Mais Bem Avaliados, Por Ano, Por Língua, Sagas e Coleções e Desporto de Luta, num só addon.",
+  "url": "https://addon-stremio-mix-de-catalogos.tmssts23.workers.dev/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series",
+   "Sagas e Coleções",
+   "Animações – Sagas e Coleções",
+   "Desporto de Luta"
+  ]
+ },
+ {
+  "name": "Moctale",
+  "description": "Unofficial Stremio add-on for Moctale, a community movie and series rating site. Browse Moctale-ranked catalogs, see Meter scores with verdict breakdowns and colored vote splits, interest counts for unreleased titles, genre vibe charts, and founder or top community reviews. Matched IMDb titles keep normal Stremio metadata and stream add-ons; unmatched titles use Moctale IDs and this add-on's detail page.",
+  "url": "https://temp-moctale-addon.onrender.com/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
  },
  {
   "name": "More Like This",
@@ -3715,6 +4210,18 @@
   ]
  },
  {
+  "name": "Napisy24 Addon",
+  "description": "Addon for getting polish subtitles from Napisy24.pl",
+  "url": "https://napisy24-stremio.top/manifest.json",
+  "resources": [
+   "subtitles"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
   "name": "Nauta Live TV",
   "description": "Canales de TV de Argentina, deportes, películas, infantiles, 24/7",
   "url": "https://nautatv.kozow.com/manifest.json",
@@ -3751,18 +4258,6 @@
   ]
  },
  {
-  "name": "NebulaStreams",
-  "description": "Fast multi-provider HTTP stream addon for movies and series",
-  "url": "https://nebulastreams.onrender.com/manifest.json",
-  "resources": [
-   "stream"
-  ],
-  "types": [
-   "movie",
-   "series"
-  ]
- },
- {
   "name": "Newsio",
   "description": "News on Stremio? Why not! Reads live headlines from YouTube, NewsMCP, Currents, newsdata.io and GNews.",
   "url": "https://newsio.up.railway.app/manifest.json",
@@ -3787,21 +4282,6 @@
   "types": [
    "tv"
   ]
- },
- {
-  "name": "Nexus",
-  "description": "JAV (Japanese Adult Video) catalog for viewers 18+. Browse and stream the latest releases, trending titles, and full studio & actress catalogs.",
-  "url": "https://app.jnexus.site/manifest.json",
-  "resources": [
-   "catalog",
-   "meta",
-   "stream"
-  ],
-  "types": [
-   "movie",
-   "other"
-  ],
-  "adult": true
  },
  {
   "name": "NhảmSubtitle AI",
@@ -3831,7 +4311,7 @@
  {
   "name": "NightKnight Cinema",
   "description": "NightKnight Cinema v2.0 (@NightKnight24) — Complete all-in-one cinema & media hub: Multi-Indexer Stream Failover, Resolution & Language/Dubbing Priority Sorter + CAM Shield, ⚡ Real-Debrid Cloud Streams (Click ⚙️ Configure), 2,200+ Global Live TV Channels & Multi-Server TV Guide (EPG), Next-Gen YouTube Channels & Creators, Twitch Live/VODs/Clips & Ad-Free HLS, Global Country & Trending Telemetry, 80+ Language Subtitles, DRM-Free Cinema & Streaming Hubs. Throne: https://throne.com/nightknight24 • GitHub: https://github.com/NightKnight24",
-  "url": "https://nightknight-cinema.vercel.app/manifest.json",
+  "url": "https://nightknight-cinema.nightknight24.workers.dev/manifest.json",
   "resources": [
    "catalog",
    "meta",
@@ -3842,6 +4322,19 @@
    "movie",
    "series",
    "channel"
+  ]
+ },
+ {
+  "name": "Nika",
+  "description": "Nika: animes em português, com fontes selecionadas e opções dubladas e legendadas.",
+  "url": "https://b4b91c1c2864-nika.baby-beamup.club/manifest.json",
+  "resources": [
+   "stream",
+   "subtitles"
+  ],
+  "types": [
+   "series",
+   "movie"
   ]
  },
  {
@@ -3898,18 +4391,6 @@
   ]
  },
  {
-  "name": "NovaStream",
-  "description": "NovaStream",
-  "url": "https://novastream.sudolocal.qzz.io/manifest.json",
-  "resources": [
-   "stream"
-  ],
-  "types": [
-   "movie",
-   "series"
-  ]
- },
- {
   "name": "Now Showing",
   "description": "TV lists and a live TV Guide from the Now Showing episode randomizer: what's on now across retro channels, daily random picks, holiday specials, movie night, and the NYT, Rotten Tomatoes and BBC top-100 lists. Catalogs only; no streams.",
   "url": "https://papaserf.github.io/now-showing/addon/manifest.json",
@@ -3923,7 +4404,7 @@
  },
  {
   "name": "NTC TV",
-  "description": "Canais ao vivo NTC TV – Esportes, Notícias e Entretenimento.",
+  "description": "Addon de TV ao vivo para Nuvio IPTV, com canais de diversas categorias, incluindo esportes, notícias, entretenimento e muito mais. 📺",
   "url": "https://ntcstudios.com.br/ntctv/manifest.json",
   "resources": [
    "catalog",
@@ -3931,7 +4412,21 @@
    "stream"
   ],
   "types": [
-   "tv"
+   "tv",
+   "channel"
+  ]
+ },
+ {
+  "name": "Nuvibox",
+  "description": "Nuvibox — Movies & TV Series streams with multi-language audio, subtitles, and zero-buffering streaming proxy.",
+  "url": "https://m.nuvibox.workers.dev/manifest.json",
+  "resources": [
+   "stream",
+   "subtitles"
+  ],
+  "types": [
+   "movie",
+   "series"
   ]
  },
  {
@@ -3962,6 +4457,17 @@
    "movie",
    "series",
    "tv"
+  ]
+ },
+ {
+  "name": "Object Shows",
+  "description": "Watch object shows in Stremio using YouTube.",
+  "url": "https://mivexia-object-shows-stremio.onrender.com/manifest.json",
+  "resources": [
+   "stream"
+  ],
+  "types": [
+   "series"
   ]
  },
  {
@@ -4001,6 +4507,19 @@
   "types": [
    "movie",
    "series"
+  ]
+ },
+ {
+  "name": "Onair",
+  "description": "Live TV for Stremio with a native EPG programme guide. Browse Entertainment, General, News and Sports channel catalogs and watch live channels from Discover or the guide grid.",
+  "url": "https://onair-addon-627038357228.europe-west1.run.app/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "tv"
   ]
  },
  {
@@ -4209,6 +4728,26 @@
  },
  {
   "name": "PencariMovie",
+  "description": "Stream movies and series from Telegram on your server. Address: https://stream1.pencarimovie.com",
+  "url": "https://stream1.pencarimovie.com/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream",
+   "subtitles"
+  ],
+  "types": [
+   "movie",
+   "series",
+   "other",
+   "anime",
+   "collection",
+   "anime.series",
+   "anime.movie"
+  ]
+ },
+ {
+  "name": "PencariMovie",
   "description": "Stream movies and series from Telegram on your server. Address: https://stream.pencarimovie.com",
   "url": "https://stream.pencarimovie.com/66ff097863dedb7ccd8401d5ffe616f3/manifest.json",
   "resources": [
@@ -4244,22 +4783,6 @@
   ]
  },
  {
-  "name": "Persian Satellite & IPTV [SUSPENDED]",
-  "description": "⚠️ We are not covering PRO server for free, since no one donated, we are shutting down this service. If donations reach to 25$ per month we can re run it again. Have a good time!",
-  "url": "https://iranian-sattelite-stremio-addon.vercel.app/manifest.json",
-  "resources": [
-   "catalog",
-   "meta",
-   "stream",
-   "subtitles"
-  ],
-  "types": [
-   "channel",
-   "movie",
-   "series"
-  ]
- },
- {
   "name": "Persian Streams",
   "description": "Fast streaming links from Iranian media providers with Persian subtitles and audio. Author: Ali Rostami Website: alirostami.com/support GitHub: https://github.com/alirostami01/Persian-Streams/",
   "url": "https://stremio.alirostami.com/streams/manifest.json",
@@ -4271,6 +4794,23 @@
   "types": [
    "movie",
    "series"
+  ]
+ },
+ {
+  "name": "Persian Stremio",
+  "description": "Persian Stremio is a free Iranian media addon for Stremio, maintained by Esmaeli. Includes Iranian movies, series, IPTV, and additional providers. Based on the original work of MrMohebi.",
+  "url": "https://pstream.ir/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream",
+   "subtitles"
+  ],
+  "types": [
+   "movie",
+   "series",
+   "tv",
+   "sport"
   ]
  },
  {
@@ -4343,6 +4883,28 @@
   ]
  },
  {
+  "name": "Pina Preload",
+  "description": "Open an episode to preload the next ones. Browse what is ready or downloading in your Real-Debrid, TorBox or AllDebrid account.",
+  "url": "https://pina-preload-stremio-addon.vercel.app/manifest.json",
+  "resources": [
+   "stream"
+  ],
+  "types": [
+   "series"
+  ]
+ },
+ {
+  "name": "Pina WatchFit",
+  "description": "Find movies by runtime with your own TMDB key and discover hand-picked series with a complete story.",
+  "url": "https://pina-watchfit-stremio-addon.vercel.app/manifest.json",
+  "resources": [
+   "catalog"
+  ],
+  "types": [
+   "series"
+  ]
+ },
+ {
   "name": "Pinoy Movies",
   "description": "Listahan ng mga Pinoy Movies.",
   "url": "https://dindz-addon.onrender.com/manifest.json",
@@ -4381,8 +4943,20 @@
   ]
  },
  {
+  "name": "Pixar · Filmografía",
+  "description": "Catálogos de películas y series por estreno y franquicia. Solo organiza fichas; no incluye reproducción ni enlaces.",
+  "url": "https://yancha10.github.io/stremio-dragonball-es-catalog/pixar/manifest.json",
+  "resources": [
+   "catalog"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
   "name": "PlavioHD",
-  "description": "Built for Plavio Media — works with Plavio and any other app that supports Stremio addons. HD movies, series and live sports over direct HTTPS, no torrents.",
+  "description": "🎬 Free movies & TV shows up to 4K — many sources in one clean, fast list, with quality, size and language on every stream ⚡ 📺 For Live TV: PlavioLive — https://addon.plavio.site/configure",
   "url": "https://hd.plavio.site/manifest.json",
   "resources": [
    "stream",
@@ -4537,6 +5111,19 @@
   ]
  },
  {
+  "name": "Polyglot — Audio Language Filter",
+  "description": "Wraps the stream add-ons you already use and filters or sorts their streams by the audio languages you choose (39 supported), detected from release names. Serves no content itself.",
+  "url": "https://polyglot.audio-filter.workers.dev/manifest.json",
+  "resources": [
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
   "name": "Popcorn Noise",
   "description": "Tells you what you're really about to watch. A weekly In Theaters catalog of US releases for the impatient, plus a stream card on movies with no digital release yet — so the grainy CAM in your stream list comes with a warning label. Click the card for the full schedule on TMDB.",
   "url": "https://addons.zrk.app/popcorn-noise/manifest.json",
@@ -4679,6 +5266,34 @@
   ]
  },
  {
+  "name": "Rakuten TV",
+  "description": "Free live TV channels from Rakuten TV: news, kids, music, sports, movies and more. Unofficial addon, not affiliated with Rakuten.",
+  "url": "https://rakuten-tv-stremio.fly.dev/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "tv"
+  ]
+ },
+ {
+  "name": "RamdonLatam Canales",
+  "description": "Películas, series y anime en español (MP4 · HLS · P2P) + canales de TV en vivo agrupados por país, tema y categoría.",
+  "url": "https://ramdonlatam.noe359866.workers.dev/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series",
+   "tv"
+  ]
+ },
+ {
   "name": "Random Movie",
   "description": "Press \"Configure\" to get a random movie.",
   "url": "https://1fe84bc728af-random-movie.baby-beamup.club/manifest.json",
@@ -4717,6 +5332,35 @@
   ]
  },
  {
+  "name": "Recommendio",
+  "description": "Smart movie and series recommendations powered by local watch history, TMDB, and a no-key Cinemeta fallback.",
+  "url": "https://recommendio.onrender.com/manifest.json",
+  "resources": [
+   "catalog",
+   "meta"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
+  "name": "Reddate YT",
+  "description": "YouTube in your app. Open the setup page to add your free YouTube API key.",
+  "url": "https://tv.reddate.xyz/yt/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series",
+   "channel",
+   "tv"
+  ]
+ },
+ {
   "name": "Rede Canais TV",
   "description": "Canais brasileiros organizados por categoria, com busca e suporte a fontes HLS autorizadas.",
   "url": "https://redecanaistv-addon-stremio.onrender.com/manifest.json",
@@ -4741,6 +5385,34 @@
   "types": [
    "movie",
    "series"
+  ]
+ },
+ {
+  "name": "Reviews & Comments",
+  "description": "Movies: Letterboxd reviews. Series/episodes: Trakt comments. Shown in the stream list; click a row to open it.",
+  "url": "https://stremio-comment-section.vercel.app/manifest.json",
+  "resources": [
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
+  "name": "Romania IPTV",
+  "description": "Filme, seriale și TV live în română. Configure obligatoriu pe site: https://addons-stremio.com/addon",
+  "url": "https://addons-stremio.com/addon/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream",
+   "subtitles"
+  ],
+  "types": [
+   "movie",
+   "series",
+   "tv"
   ]
  },
  {
@@ -4770,6 +5442,18 @@
   ],
   "types": [
    "tv"
+  ]
+ },
+ {
+  "name": "RosettaSubs",
+  "description": "Subtitles in 30+ languages from OpenSubtitles, SubDL, and Wyzie — with dual-language immersion tracks and instant AI translation when subtitles are missing in your language.",
+  "url": "https://rosettasubs.mwatney.com/manifest.json",
+  "resources": [
+   "subtitles"
+  ],
+  "types": [
+   "movie",
+   "series"
   ]
  },
  {
@@ -4806,6 +5490,19 @@
   "types": [
    "movie",
    "series"
+  ]
+ },
+ {
+  "name": "RTP Ensina",
+  "description": "Os vídeos do RTP Ensina, por ciclo de ensino, a tocar no Stremio. Addon não oficial, sem qualquer ligação à RTP.",
+  "url": "https://tvs-de-portugal.fly.dev/ensina/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "movie"
   ]
  },
  {
@@ -4879,18 +5576,6 @@
   ]
  },
  {
-  "name": "Sagas & Collections",
-  "description": "As sagas mais conhecidas (Marvel, Star Wars, Harry Potter…) e as de animação (Toy Story, Shrek, Frozen…) do mais antigo para o mais recente, com vistas por ordem cronológica, filmes e séries.",
-  "url": "https://addon-stremio-sagas-e-colecoes.tmssts23.workers.dev/manifest.json",
-  "resources": [
-   "catalog"
-  ],
-  "types": [
-   "Sagas e Coleções",
-   "Animações – Sagas e Coleções"
-  ]
- },
- {
   "name": "Sagas and Marathons",
   "description": "Pack movies into sagas and marathons",
   "url": "https://www.figarocorso.info/stremio/manifest.json",
@@ -4925,6 +5610,46 @@
   ],
   "types": [
    "tv"
+  ]
+ },
+ {
+  "name": "Scrapist",
+  "description": "Movies, series and Live TV in Stremio or Nuvio. Connect debrid for movies and series.",
+  "url": "https://scrapist.tv/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series",
+   "anime",
+   "tv"
+  ]
+ },
+ {
+  "name": "ScyllaPick",
+  "description": "Merges and ranks streams from your other add-ons and tags them with one bingeGroup so auto-next keeps working.",
+  "url": "https://scyllapick.onrender.com/manifest.json",
+  "resources": [
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
+  "name": "Seedoca",
+  "description": "Encontre opções de reprodução para filmes e séries com filtros de qualidade.",
+  "url": "https://seedoca.mauriciomeirellesjunior.workers.dev/manifest.json",
+  "resources": [
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series"
   ]
  },
  {
@@ -4973,6 +5698,18 @@
   "resources": [
    "catalog",
    "meta",
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
+  "name": "Sessão Fechada",
+  "description": "Addon brasileiro com opções dubladas em destaque, curadoria de filmes, séries e animes, catálogos por horário e apps próprios para TV e celular. O acesso é pessoal e grátis: instale este e toque no aviso em qualquer filme, ou entre direto em sessaofechada.duckdns.org para pegar o seu link (pelo Telegram, Discord ou e-mail).",
+  "url": "https://sessaofechada.duckdns.org/vitrine/manifest.json",
+  "resources": [
    "stream"
   ],
   "types": [
@@ -5060,6 +5797,18 @@
   ]
  },
  {
+  "name": "Sinhala Subtitles (Zoom.lk + SubDL)",
+  "description": "Fast Sinhala subtitle addon for Stremio & Nuvio with Zoom.lk + SubDL API, RAR/ZIP extraction, and UTF-8 SRT support.",
+  "url": "https://sinhala-subs-addon.kiyamaninfo.workers.dev/manifest.json",
+  "resources": [
+   "subtitles"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
   "name": "Sitcom Catalogs",
   "description": "Browse classic and modern sitcoms",
   "url": "https://dev.nebulawp.org/stremio/sitcoms-addon/manifest.json",
@@ -5132,6 +5881,21 @@
   "types": [
    "movie",
    "series"
+  ]
+ },
+ {
+  "name": "Sootio",
+  "description": "Your ultimate debrid companion. Sootio intelligently searches your debrid services for cached torrents, using a smart, tiered scoring system to prioritize the highest quality streams first.",
+  "url": "https://sooti.info/manifest.json",
+  "resources": [
+   "catalog",
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series",
+   "anime",
+   "other"
   ]
  },
  {
@@ -5369,6 +6133,18 @@
   ]
  },
  {
+  "name": "StreamFusionReborn",
+  "description": "StreamFusionReborn enhances Stremio by integrating torrent indexers and debrid services, providing access to a vast array of cached torrent sources. This plugin seamlessly bridges Stremio with popular indexers and debrid platforms, offering users an expanded content library and a smooth streaming experience.",
+  "url": "https://streamfusion.stremio-epsilon.ca/manifest.json",
+  "resources": [
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
   "name": "StreamGram",
   "description": "Free, open-source Telegram addon for Stremio. Search and stream videos from your Telegram account. Requires your own server and Telegram account; open Configure for installation instructions.",
   "url": "https://streamgram.duckdns.org/manifest.json",
@@ -5398,19 +6174,6 @@
   "name": "Streaming Catalogs Plus",
   "description": "Streaming Catalog Plus organizes general movies and series by platform (Netflix, Disney+, Prime Video, HBO Max, SkyShowtime and Crunchyroll), excluding kids content and adding initial-letter subcategories, region, language, maturity, dynamic sorting and continuous loading.",
   "url": "https://scplus.duckdns.org/manifest.json",
-  "resources": [
-   "catalog",
-   "meta"
-  ],
-  "types": [
-   "movie",
-   "series"
-  ]
- },
- {
-  "name": "StreamLists · test",
-  "description": "Tutti i cataloghi StreamLists di questo utente.",
-  "url": "https://streamlists.stremio-italia.eu/u/test/manifest.json",
   "resources": [
    "catalog",
    "meta"
@@ -5547,6 +6310,18 @@
   ]
  },
  {
+  "name": "Stremio Stats",
+  "description": "How many movies you’ve watched on Stremio, how many hours, your favourite genres, directors, days and times, and the list of all of them. Open \"Configure\" for the full dashboard.",
+  "url": "https://stremiostats.stream/manifest.json",
+  "resources": [
+   "catalog",
+   "meta"
+  ],
+  "types": [
+   "movie"
+  ]
+ },
+ {
   "name": "Stremio Status",
   "description": "Shows health status of stremio addons & services",
   "url": "https://addon.stremio-status.com/manifest.json",
@@ -5661,7 +6436,7 @@
  },
  {
   "name": "Stremy",
-  "description": "1-click install, no setup. No debrid, no account, no email. Ready-made library, cached at high speed, about 9 in 10 titles with German + English audio. 30 days free in 1080p, up to 4K with a pass.",
+  "description": "1-click install, no setup. No debrid, no account, no email. Ready-made library, cached at high speed, about 9 in 10 titles with German + English audio. 14 days free in 1080p, up to 4K with a pass.",
   "url": "https://stremy.eu/manifest.json",
   "resources": [
    "stream"
@@ -5837,14 +6612,15 @@
   ]
  },
  {
-  "name": "Subtis - Beta Pública",
-  "description": "Subtis es tu fuente de subtítulos para tus películas favoritas.",
-  "url": "https://stremio.fly.dev/manifest.json",
+  "name": "SubsZone",
+  "description": "כתוביות בעברית מסאבסזון",
+  "url": "https://subszone.net/stremio-addon/manifest.json",
   "resources": [
    "subtitles"
   ],
   "types": [
-   "movie"
+   "movie",
+   "series"
   ]
  },
  {
@@ -5873,7 +6649,7 @@
  },
  {
   "name": "Subtitle Sync",
-  "description": "Subtitle Sync for Stremio finds subtitles in your language and times them to the exact file you are playing, using the video's own subtitle track when it can. Subtitles come from OpenSubtitles (a free account is needed), plus Titlovi.com (paid), SubDL, SubSource, Subs.ro (Romanian) and AltyaziDB (Turkish) if you add them. Before the subtitle menu opens, one that lines up is put on top, and every subtitle says how it was timed. With TorBox the timing follows the video's own subtitle track; otherwise it is lined up using OpenSubtitles. With your own free Gemini key, a subtitle is translated by machine when none exists in your languages. Questions or problems: subtitlesync.stream/discord (Discord) or subtitlesync.stream/github (GitHub). Free and without ads; its server runs on donations: https://ko-fi.com/antebellum",
+  "description": "Subtitle Sync finds subtitles in your language and times them to the exact file you are playing, using the video's own subtitle track when it can. It works in Stremio, Nuvio and other apps that load Stremio addons. Subtitles come from OpenSubtitles (a free account is needed), plus Titlovi.com (paid), SubDL, SubSource, TheSubtitleDB, Subs.ro (Romanian), AltyaziDB (Turkish) and Jimaku (Japanese) if you add them. Before the subtitle menu opens, one that lines up is put on top, and every subtitle says how it was timed. With TorBox the timing follows the video's own subtitle track; otherwise it is lined up using OpenSubtitles. With your own key for Gemini (free), DeepL or OpenRouter, a subtitle is translated by machine when none exists in your languages. Questions or problems: subtitlesync.stream/discord (Discord) or subtitlesync.stream/github (GitHub). Free and without ads; its server runs on donations: https://ko-fi.com/antebellum",
   "url": "https://subtitlesync.stream/manifest.json",
   "resources": [
    "subtitles"
@@ -5903,6 +6679,7 @@
   "description": "Subtitles in your language for any movie or TV show: subtitle.ifim translates the English subtitles that match your video with AI. 20+ languages, bilingual option. Free API key at subtitle.ifim.shop.",
   "url": "https://subtitle.ifim.shop/stremio/manifest.json",
   "resources": [
+   "catalog",
    "subtitles"
   ],
   "types": [
@@ -5947,6 +6724,20 @@
   "types": [
    "movie",
    "series"
+  ]
+ },
+ {
+  "name": "SUPREME",
+  "description": "Find playback options for movies, series, and anime, filtered and sorted your way.",
+  "url": "https://supreme.aqvenr.workers.dev/manifest.json",
+  "resources": [
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series",
+   "anime",
+   "other"
   ]
  },
  {
@@ -6053,6 +6844,18 @@
   ]
  },
  {
+  "name": "TMDB Catalog: Year, Country & Rating",
+  "description": "⚙️ Setup required: open https://tmdb-year-catalog-addon.vercel.app/configure, add your free TMDB key and install from there. Browse top movies and series by country of origin, year/decade and TMDB rating, with smart search (\"2023 8+\", \"dune 2024\"). Returns IMDb IDs compatible with all stream addons. Works in Stremio, Nuvio and Alder.",
+  "url": "https://tmdb-year-catalog-addon.vercel.app/manifest.json",
+  "resources": [
+   "catalog"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
   "name": "TMDB Collections",
   "description": "Addon lets you explore TMDB Collections, which are essentially grouped movie series. Discover collections featuring newly released movies or browse catalogs of popular and top-rated collections. You can filter by genre or search collections by actor, director, writer, movie or collection name in any language.",
   "url": "https://61ab9c85a149-tmdb-collections.baby-beamup.club/manifest.json",
@@ -6119,6 +6922,18 @@
    "movie",
    "series",
    "anime"
+  ]
+ },
+ {
+  "name": "TokyAddon",
+  "description": "Filmes e episódios encontrados no TokyVideo",
+  "url": "https://tokyaddon.onrender.com/manifest.json",
+  "resources": [
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series"
   ]
  },
  {
@@ -6211,7 +7026,7 @@
  },
  {
   "name": "TorrentClaw",
-  "description": "One addon instead of eight: streams, TMDB metadata, subtitles, anime IDs and debrid — all in one. Replaces Torrentio + Cinemeta + OpenSubtitles + Anime Kitsu. 30+ sources, every result AI-verified against the real file (TrueSpec ✅) and quality-scored, streams sorted by your language. Bring your own debrid (RealDebrid, AllDebrid, TorBox, Premiumize) for instant cached playback — no account needed. Spanish/LATAM sources built in. No dead links, no fakes. Changelog: https://torrentclaw.com/stremio/changelog",
+  "description": "One addon instead of eight: streams, TMDB metadata, subtitles, anime IDs and debrid — all in one. Replaces Torrentio + Cinemeta + OpenSubtitles + Anime Kitsu. 30+ sources, every result AI-verified against the real file (TrueSpec ✅) and quality-scored, streams sorted by your language. Bring your own debrid (RealDebrid, AllDebrid, TorBox, Premiumize) for instant cached playback — no account needed. Spanish/LATAM sources built in. No dead links, no fakes. Works in Stremio, Nuvio and AIOStreams. Changelog: https://torrentclaw.com/stremio/changelog",
   "url": "https://torrentclaw.com/api/stremio/manifest.json",
   "resources": [
    "meta",
@@ -6317,15 +7132,6 @@
  },
  {
   "name": "Trakt Tv",
-  "description": "Addon for getting Trakt's public and user lists, recommendations and watch list. user authentication failed, please try again",
-  "url": "https://2ecbbd610840-trakt.baby-beamup.club/eyJsaXN0cyI6W10sImlkcyI6WyJrYW5rYXBvbGF0Oml6bGV5ZWNla2xlcmltOmFkZGVkLGFzYyIsImthbmthcG9sYXQ6bXlhbmltZWxpc3Q6YWRkZWQsYXNjIiwia2Fua2Fwb2xhdDpzZXZkaWNlZ2ltLWlsZS1pemxlbmVjZWtsZXI6YWRkZWQsYXNjIl0sImFjY2Vzc190b2tlbiI6Ijk4OTJjMzYzZDJjNTVmYjZhYmI0ZjZlMjQ3YTBjNzIwZjdkMjBmYWVhYTNlODIxZjY5OTY5OTgyZGQ5NGNjMjEiLCJyZWZyZXNoX3Rva2VuIjoiMTZhOTU3NDVlMmZkZGFhZTYxNGU4MzlkNTE2OGNkZjMzNTAzZWI3ZDMxNTRiMTgyZDQyZDEwM2FlMjdkMmUzNSIsImV4cGlyZXMiOjE3Mzk2NzAyNzgsInJlbW92ZVByZWZpeCI6ZmFsc2V9/manifest.json",
-  "resources": [
-   "meta"
-  ],
-  "types": []
- },
- {
-  "name": "Trakt Tv",
   "description": "Addon for getting Trakt's public and user lists, recommendations and watch list.",
   "url": "https://2ecbbd610840-trakt.baby-beamup.club/manifest.json",
   "resources": [
@@ -6334,15 +7140,13 @@
   "types": []
  },
  {
-  "name": "Tu Subtitulo",
-  "description": "Obtiene subtitulos de series en español de españa, español latino, catalán e inglés de TuSubtitulo.com, este addon no está afiliado a TuSubtitulo.com",
-  "url": "https://58196d6c26cf-stremio-tusubtitulo.baby-beamup.club/manifest.json",
+  "name": "Trakt Tv",
+  "description": "Addon for getting Trakt's public and user lists, recommendations and watch list. user authentication failed, please try again",
+  "url": "https://2ecbbd610840-trakt.baby-beamup.club/eyJsaXN0cyI6W10sImlkcyI6WyJrYW5rYXBvbGF0Oml6bGV5ZWNla2xlcmltOmFkZGVkLGFzYyIsImthbmthcG9sYXQ6bXlhbmltZWxpc3Q6YWRkZWQsYXNjIiwia2Fua2Fwb2xhdDpzZXZkaWNlZ2ltLWlsZS1pemxlbmVjZWtsZXI6YWRkZWQsYXNjIl0sImFjY2Vzc190b2tlbiI6Ijk4OTJjMzYzZDJjNTVmYjZhYmI0ZjZlMjQ3YTBjNzIwZjdkMjBmYWVhYTNlODIxZjY5OTY5OTgyZGQ5NGNjMjEiLCJyZWZyZXNoX3Rva2VuIjoiMTZhOTU3NDVlMmZkZGFhZTYxNGU4MzlkNTE2OGNkZjMzNTAzZWI3ZDMxNTRiMTgyZDQyZDEwM2FlMjdkMmUzNSIsImV4cGlyZXMiOjE3Mzk2NzAyNzgsInJlbW92ZVByZWZpeCI6ZmFsc2V9/manifest.json",
   "resources": [
-   "subtitles"
+   "meta"
   ],
-  "types": [
-   "series"
-  ]
+  "types": []
  },
  {
   "name": "Tu Tiên TV",
@@ -6412,6 +7216,20 @@
   ]
  },
  {
+  "name": "TV Portuguesa",
+  "description": "Filmes, séries e novelas portugueses, de novelasportuguesass.com e de tugaflix.run. Addon não oficial, sem qualquer ligação aos sites.",
+  "url": "https://tvs-de-portugal.fly.dev/portuguesa/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
   "name": "TVDB Search",
   "description": "Search TVDB for movies, series, and anime. Provides comprehensive search functionality with metadata in your preferred language.",
   "url": "https://tvdb.nepiraw.com/manifest.json",
@@ -6453,6 +7271,19 @@
  },
  {
   "name": "TVPlay",
+  "description": "Canais de TV ao vivo e jogos, com guia de programação (EPG). Relay HLS com headers do CDN + stream direto com proxyHeaders.",
+  "url": "https://c69e439124f3-tvplay.baby-beamup.club/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "tv"
+  ]
+ },
+ {
+  "name": "TVPlay",
   "description": "Canais de TV ao vivo no Stremio, com catálogo atualizado automaticamente e relay HLS próprio para tocar em qualquer player.",
   "url": "https://tvplay.megaembed-frost.workers.dev/manifest.json",
   "resources": [
@@ -6468,6 +7299,19 @@
   "name": "TVs de Portugal",
   "description": "Só os canais, sem programas nem podcasts. Addon não oficial, sem qualquer ligação à RTP, à SIC nem à TVI.",
   "url": "https://tvs-de-portugal.fly.dev/tv/manifest.json",
+  "resources": [
+   "catalog",
+   "meta",
+   "stream"
+  ],
+  "types": [
+   "tv"
+  ]
+ },
+ {
+  "name": "Tvvio",
+  "description": "Canais de TV ao vivo (Filmes e Séries, Variedades, Notícias, Esportes, Canais Abertos, Infantil e Religiosos) via Tvvio, com guia de programação (EPG). Relay HLS com headers do CDN + stream direto com proxyHeaders.",
+  "url": "https://c69e439124f3-tvvio.baby-beamup.club/manifest.json",
   "resources": [
    "catalog",
    "meta",
@@ -6545,7 +7389,7 @@
  },
  {
   "name": "Ultimate Smart Subs (USS)",
-  "description": "Multi-source subtitles for Stremio and Nuvio: smart release matching, auto sync and bilingual subtitles. Optional Gemini/DeepL AI translation and Gemini/OpenAI review use your own keys. Searches OpenSubtitles, SubDL, SubSource and local sources. Basic search is keyless.",
+  "description": "Smart Stremio subtitles that fit your video and your language. Find and sync matching tracks, add bilingual subtitles, or use optional AI translation and second-pass review. Free subtitle search without an API key.",
   "url": "https://uss.ezerche.com/manifest.json",
   "resources": [
    "subtitles"
@@ -6639,6 +7483,18 @@
   ]
  },
  {
+  "name": "Viewio",
+  "description": "Streams, catalogues and subtitles, tailored to you, in a single addon.",
+  "url": "https://addon.viewio.me/manifest.json",
+  "resources": [
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
   "name": "VipTorrent",
   "description": "Phim Chiếu Rạp, Phim Lẻ, Phim Bộ, Anime & Truyền Hình Trực Tuyến IPTV. Tích hợp Động cơ Cào Tự Chủ 100%, Phụ đề Tiếng Việt tự động & Tóm tắt Phim Việt Hóa TMDB. Hỗ trợ toàn bộ 24 nguồn: YTS(+), EZTV(+), RARBG(+), 1337x(+), ThePirateBay(+), KickassTorrents(+), TorrentGalaxy(+), MagnetDL(+), HorribleSubs(+), NyaaSi(+), TokyoTosho(+), AniDex(+), nekoBT(+), Rutor(+), Rutracker(+), Comando(+), BluDV(+), MicoLeaoDublado(+), Torrent9(+), ilCorSaRoNeRo(+), MejorTorrent(+), Wolfmax4k(+), Cinecalidad(+), BestTorrents(+).",
   "url": "https://viptorrent.nadan.cloud/manifest.json",
@@ -6702,6 +7558,18 @@
    "meta"
   ],
   "types": [
+   "series"
+  ]
+ },
+ {
+  "name": "Watch History",
+  "description": "Everything you've watched, as filterable rows: your Stremio history plus anything you mark or import as watched. Made alongside Mycelium.",
+  "url": "https://mycelium.myceliation.workers.dev/history/manifest.json",
+  "resources": [
+   "catalog"
+  ],
+  "types": [
+   "movie",
    "series"
   ]
  },
@@ -6843,6 +7711,19 @@
   ]
  },
  {
+  "name": "Watshasha",
+  "description": "Discover curated Arabic films and television series",
+  "url": "https://watshasha.vercel.app/manifest.json",
+  "resources": [
+   "catalog",
+   "meta"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
   "name": "Waypoint",
   "description": "Resume hints and Continue Watching from Trakt. See exactly where to seek to pick up where you left off — across any Trakt-connected app.",
   "url": "https://41cf857f6e87-waypoint.baby-beamup.club/manifest.json",
@@ -6960,6 +7841,18 @@
   ]
  },
  {
+  "name": "WLATINO Fusión",
+  "description": "Addon compatible con Stremio/Nuvio/Fusion con contenido en español, latino y subtitulado.",
+  "url": "https://wlatino-fusion.nuvio1.workers.dev/eyJhY2Nlc3NfZW1haWwiOiJtcDNlZHdAZ21haWwuY29tIn0/manifest.json",
+  "resources": [
+   "stream"
+  ],
+  "types": [
+   "movie",
+   "series"
+  ]
+ },
+ {
   "name": "Wyzie Subs",
   "description": "Subtitles from Wyzie sources, matched to your release, with cleanup options. Pro keys add more providers (including anime), dual-language subtitles, SDH removal and profanity masking. AI translation works on any key. Get a free key at sub.wyzie.io/redeem.",
   "url": "https://stremio.wyzie.io/manifest.json",
@@ -6968,18 +7861,6 @@
   ],
   "types": [
    "movie",
-   "series"
-  ]
- },
- {
-  "name": "X-Files: Mythology Arc",
-  "description": "A curated collection of The X-Files mythology arc episodes - the overarching conspiracy storyline across all seasons. This addon *Does NOT provide any streaming sources*",
-  "url": "https://4e9abfcf9dcb-xfiles-mythology.baby-beamup.club/manifest.json",
-  "resources": [
-   "catalog",
-   "meta"
-  ],
-  "types": [
    "series"
   ]
  },
@@ -6998,20 +7879,6 @@
    "series",
    "tv"
   ]
- },
- {
-  "name": "xxxClub",
-  "description": "High Quality Adult Content Scraper by github.com/vauth.",
-  "url": "https://xclub-stremio.vercel.app/manifest.json",
-  "resources": [
-   "catalog",
-   "meta",
-   "stream"
-  ],
-  "types": [
-   "movie"
-  ],
-  "adult": true
  },
  {
   "name": "yastream",
@@ -7117,33 +7984,6 @@
   ]
  },
  {
-  "name": "Zelka & Zamunda Addon",
-  "description": "Stream movies and series from Zelka.org and Zamunda.net trackers",
-  "url": "https://350ca7a1c885-zelka2stremio.baby-beamup.club/manifest.json",
-  "resources": [
-   "stream"
-  ],
-  "types": [
-   "movie",
-   "series"
-  ]
- },
- {
-  "name": "Zeus",
-  "description": "Encontre animes, filmes, séries, doramas e novelas em fontes selecionadas, com opções dubladas e legendadas em português.",
-  "url": "https://zeus-br.shardweb.app/manifest.json",
-  "resources": [
-   "catalog",
-   "meta",
-   "stream",
-   "subtitles"
-  ],
-  "types": [
-   "series",
-   "movie"
-  ]
- },
- {
   "name": "ZinTV BR",
   "description": "Canais de TV aberta, rádios, cinema grátis e TV do mundo, além dos catálogos dos streamings do Brasil. Feito por drinkzin.",
   "url": "https://streambr.onrender.com/manifest.json",
@@ -7229,7 +8069,7 @@
  },
  {
   "name": "🍿 Subtitles: Extended",
-  "description": "Subtitles from 14 sources, best match first • Cleaned of ads and junk • Spoiler-free notes in the quiet moments: facts, trivia, cast, songs, scares, recaps, stingers",
+  "description": "Subtitles from 17 sources, best match first • Cleaned of ads and junk • Spoiler-free notes in the quiet moments: facts, trivia, cast, songs, scares, recaps, stingers",
   "url": "https://popcorn-notes.lsoares.workers.dev/manifest.json",
   "resources": [
    "subtitles"
@@ -7350,18 +8190,6 @@
   ],
   "types": [
    "movie"
-  ]
- },
- {
-  "name": "🕒 Clockrr (Top Right)",
-  "description": "Digital clock overlay via subtitles - flashes current time briefly, then disappears. Perfect for checking time when pausing.",
-  "url": "https://clockrr.vercel.app/manifest.json",
-  "resources": [
-   "subtitles"
-  ],
-  "types": [
-   "movie",
-   "series"
   ]
  },
  {
